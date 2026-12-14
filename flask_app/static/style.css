@@ -1,0 +1,18 @@
+
+/*style sheet 
+*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #140f0f;
+    padding: 30px;
+}
+p{
+    color: aliceblue;
+}
+h1 {
+    color: darkblue;
+}
+
+a {
+    color: blue;
+}
